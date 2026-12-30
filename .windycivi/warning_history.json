@@ -4,9 +4,9 @@
     "error_count": 1,
     "skipped_count": 0,
     "sample_warnings": [
-      "14:59:19 WARNING openstates: No versions were found for HJR 4200",
-      "14:59:34 WARNING openstates: No versions were found for HJR 4202",
-      "14:59:53 WARNING openstates: No versions were found for HJM 4001"
+      "15:51:42 WARNING openstates: No versions were found for HJR 4204",
+      "15:51:45 WARNING openstates: No versions were found for SJR 8200",
+      "15:51:55 WARNING openstates: No versions were found for HJR 4201"
     ],
     "failure_type": "NONE",
     "error_summary": ""
