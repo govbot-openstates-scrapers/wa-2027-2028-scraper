@@ -10,5 +10,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-31": {
+    "warning_count": 9,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "15:14:19 WARNING openstates: No versions were found for HJR 4202",
+      "15:16:23 WARNING openstates: No versions were found for HJR 4203",
+      "15:16:43 WARNING openstates: No versions were found for HJR 4200"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
