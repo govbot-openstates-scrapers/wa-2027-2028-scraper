@@ -22,5 +22,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2027-01-01": {
+    "warning_count": 12,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "15:44:22 WARNING openstates: No versions were found for SJR 8201",
+      "15:44:26 WARNING openstates: No versions were found for HCR 4401",
+      "15:44:28 WARNING openstates: No versions were found for HJR 4204"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
