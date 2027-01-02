@@ -34,5 +34,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2027-01-02": {
+    "warning_count": 12,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "14:23:38 WARNING openstates: No versions were found for HCR 4400",
+      "14:24:35 WARNING openstates: No versions were found for HJM 4000",
+      "14:24:52 WARNING openstates: No versions were found for HJR 4202"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
